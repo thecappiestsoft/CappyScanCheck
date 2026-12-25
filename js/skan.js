@@ -1,4 +1,4 @@
-/* KapiScanCheck – układ karty, kod karty, odczyt obrazu, punkty i analiza pytań. Bez ekranu, działa też w Node.
+/* CappyScanCheck – układ karty, kod karty, odczyt obrazu, punkty i analiza pytań. Bez ekranu, działa też w Node.
    Wymiary karty w milimetrach; punkt (0, 0) to środek lewego górnego znacznika. */
 (function (g) {
   'use strict';
