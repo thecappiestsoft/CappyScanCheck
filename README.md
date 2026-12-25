@@ -1,5 +1,7 @@
 # CappyScanCheck – kartkówki sprawdzone kamerą
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyScanCheck na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyscancheck/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyScanCheck/**
 
 Narzędzie dla nauczyciela. Drukujesz karty odpowiedzi, a potem pokazujesz je kamerze laptopa albo wczytujesz zdjęcia. Program odczytuje zamalowane kółka, porównuje je z kluczem i liczy punkty.
